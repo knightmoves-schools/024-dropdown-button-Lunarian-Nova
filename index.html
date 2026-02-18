@@ -4,7 +4,15 @@
     <title>Dropdowns</title>
     <link rel="stylesheet" href="style.css">
     <style>
-        
+        /* hide dropdown content by default */
+        .drop-down-content {
+            display: none;
+        }
+
+        /* show the content when hovering over the parent drop-down */
+        .drop-down:hover .drop-down-content {
+            display: block;
+        }
     </style>
 </head>
 
